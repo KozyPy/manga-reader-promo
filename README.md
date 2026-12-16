@@ -4,11 +4,11 @@
 
 ### Read Manga, Manhwa & Manhua online — free, clean, fast.
 
-[![Live Site](https://img.shields.io/badge/🌐_Live_Site-mangashelf-6d5cff?style=for-the-badge)](https://manga-reader.vercel.app)
+[![Live Site](https://img.shields.io/badge/🌐_Live_Site-mangashelf-6d5cff?style=for-the-badge)](https://mangashelf-three.vercel.app)
 [![No Sign-up](https://img.shields.io/badge/Sign--up-Not_Required-35d6a4?style=for-the-badge)](#)
 [![Mobile Ready](https://img.shields.io/badge/Mobile-Ready-ff5c9a?style=for-the-badge)](#)
 
-**➡️ [Open MangaShelf and start reading](https://manga-reader.vercel.app)**
+**➡️ [Open MangaShelf and start reading](https://mangashelf-three.vercel.app)**
 
 </div>
 
@@ -40,7 +40,7 @@ MangaShelf is a modern reader built for people who actually binge comics — esp
 
 ## 🚀 Quick start
 
-1. Go to **[manga-reader.vercel.app](https://manga-reader.vercel.app)**
+1. Go to **[manga-reader.vercel.app](https://mangashelf-three.vercel.app)**
 2. Browse trending, manhwa, manhua or manga — or press **Ctrl/⌘ K** to search.
 3. Open a title, pick a source and chapter, and read.
 
